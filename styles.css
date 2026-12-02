@@ -154,11 +154,11 @@ h3{
 	font-weight: bold;
 	
 }
-.button1:hover{
+.button:hover{
 	background-color: brown;
 }
 
-.button1{
+.button{
 	border: 1px solid black;
 	font-size: 25px;
 	color: white;
