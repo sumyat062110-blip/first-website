@@ -15,7 +15,7 @@ function openPage(){
 function Question2() {
 	document.getElementById("question-text").innerHTML = "Why is biodiversity important?";
 	document.getElementById("question-link").innerHTML = "https://www.conservation.org/news/why-is-biodiversity-important";
-	document.getElementById("image").src = "ImportanceOfBiodiversity.png";
+	document.getElementById("image").src = "images/ImportanceOfBiodiversity.png";
 	document.getElementById("answer1-label").innerHTML = "Wildlife supports the healthy ecosystems that we rely on.";
 	document.getElementById("answer2-label").innerHTML = "Keeping biodiverse ecosystems intact helps humans stay healthy.";
 	document.getElementById("answer3-label").innerHTML = "Biodiversity is an essential part of the solution to climate change.";
@@ -26,7 +26,7 @@ function Question2() {
 function Question3(){
 	document.getElementById("question-text").innerHTML = "What action can protect our planet?";
 	document.getElementById("question-link").innerHTML = "https://www.un.org/en/actnow/ten-actions";
-	document.getElementById("image").src = "HealthyPlanet.png";
+	document.getElementById("image").src = "images/HealthyPlanet.png";
 	document.getElementById("answer1-label").innerHTML = "Expanding urban areas without considering wildlife habitats.";
 	document.getElementById("answer2-label").innerHTML = "Replacing natural forests with large industrial developments.";
 	document.getElementById("answer3-label").innerHTML = "Protecting forests, restoring ecosystems, and preserving biodiversity.";
